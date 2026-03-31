@@ -144,11 +144,14 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 ---
 
-## 🙋‍♂️ Author
 
+<<<<<<< HEAD
 **Vishnu Mutha**  
 
 ---
 
 *If you found this useful, please ⭐ the repo!*
 "# netflix-analysis" 
+=======
+  
+>>>>>>> ffd4e181b6d3233a08c1b47297b4cd89f4432c07
