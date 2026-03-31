@@ -146,8 +146,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 ## 🙋‍♂️ Author
 
-**Your Name**  
-[GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](https://linkedin.com/in/YOUR_PROFILE)
+**Vishnu Mutha**  
 
 ---
 
